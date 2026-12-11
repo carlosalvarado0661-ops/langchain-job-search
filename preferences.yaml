@@ -1,0 +1,41 @@
+# Your job search preferences. Edit these, then run:  python main.py
+
+# Job title(s) to search for (words must appear in the title)
+job_titles:
+  - Data Analyst
+  - Software Engineer
+
+# Where to look. City/state, zip code, or "remote". Leave empty for anywhere.
+locations:
+  - Austin, TX
+  - remote
+
+# Job role(s): full_time, part_time, internship, contract, permanent, any
+job_roles:
+  - full_time
+  - internship
+
+# Words you want in the job description (skills, tools, etc.)
+description_keywords:
+  - python
+  - sql
+# "any" = at least one keyword must appear, "all" = every keyword must appear
+description_match: any
+
+# Words that rule a job out
+exclude_keywords:
+  - senior
+  - principal
+
+# Application due date: set true to keep only jobs that list a deadline.
+# (Adzuna has no deadline field, so it's read from the description when present.)
+only_with_due_date: false
+
+# Optional extras
+country: us            # us, gb, ca, au, de, fr, in, ...
+max_days_old: 30       # only jobs posted in the last N days
+results_per_search: 20 # max 50
+salary_min:            # e.g. 60000, or leave empty
+extra_notes: ""        # anything else for the AI agent, e.g. "entry level, no clearance"
+
+output_file: jobs.xlsx
